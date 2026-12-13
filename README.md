@@ -22,7 +22,7 @@ CREATE DATABASE task_db;
 cd backend
 npm install
 cp .env.example .env
-# .env файл дотор өөрийн MySQL нууц үгийг тохируулна
+# .env файл дотор өөрийн MySQL gggggggggggggggggggggg
 npm run start:dev
 ```
 *Систем анх асах үед `seed.service.ts` автоматаар ажиллаж 1 Admin, 2 User, 8 жишиг даалгавар үүсгэнэ.*
